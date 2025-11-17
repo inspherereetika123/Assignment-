@@ -1,0 +1,111 @@
+Q1. What is an API? Give an example, where an API is used in real life.
+ANS1. A collection of guidelines and procedures known as an API (Application Programming Interface) enables communication between two software programs.
+
+ • It functions similarly to a messenger, receiving a request from one piece of software, sending it to another, and then returning the result.
+
+ • Without having to comprehend the internal workings of another application, APIs enable developers to access its data or capabilities.
+
+ • By enabling many systems to cooperate, they improve the speed, security, and scalability of apps.
+ 
+An actual example of an API:
+
+ • The travel website uses APIs to retrieve flight information from several airlines when you purchase a ticket online.
+
+ • To display available flights, costs, schedules, and seats, APIs link the travel website to airline databases.
+
+ • The travel website wouldn't be able to automatically access real-time data from airlines without APIs.
+
+Q2. Q2. Give advantages and disadvantages of using API.
+
+ANS2. Advantages of API 
+
+ • Simple Integration: APIs enable seamless communication and collaboration between various software systems.
+ • Saves Time and Effort: Rather than starting from scratch, developers can reuse pre-existing functions.
+ • Automation: APIs allow actions and data transfer to be done automatically without the need for human intervention.
+ • Enhanced Efficiency: By utilizing real-time data, applications become quicker and more responsive.
+ • Improved User Experience: APIs enable apps to deliver up-to-date data (e.g., live weather, payments).
+ • Scalability: As the system expands, APIs facilitate the addition of new functionality.
+ • Enhanced Security: By utilizing tokens and permissions, APIs enable restricted access to data.
+
+The Disadvatages of Using APIs
+
+ • Dependency on Third Parties: Your application is impacted if the API provider experiences problems or outages.
+ • Security Risks: APIs with inadequate security may be hacked or abused.
+ • Limited Control: The API provider's rules must be adhered to by developers.
+ • Version Changes: In order to remain compatible with API updates, your application may need to be modified.
+ • Expenses: Businesses may charge for the use of some APIs.
+ • Complexity: It may take effort and technical expertise to integrate complex APIs.
+
+Q3. Q3. What is a Web API? Differentiate between API and Web API.
+
+ANS3. An API that can be accessed using web technologies like HTTP/HTTPS is known as a Web API. It facilitates communication over the internet between a client (browser or application) and a server.  Web APIs are frequently used to deliver or get data via URLs (endpoints).
+ • For instance, using an internet weather service to get weather information on your phone.
+
+The Difference Between Web API and API
+
+ • Adaptable to any environment, including software, libraries, operating systems, and applications.
+ • It can function both offline and within a system; it is not restricted to the web.
+ •  It might make use of many communication techniques (files, protocols, libraries).
+ •  Java API, Windows API, and database API are a few examples.
+
+ Web-based API
+
+ Using HTTP/HTTPS protocols for communication, this kind of API was created especially to function over the web.
+ • Always needs a network or internet connection.
+ •  REST API, Google Maps Web API, and Weather Web API are a few examples.
+
+Q4. Explain REST and SOAP Architecture. Mention shortcomings of SOAP.
+
+ANS4. Representational State Transfer (REST) Architecture
+
+ • Network-based apps are designed using the REST architectural approach.
+ • It is easy to use and extensively utilized because it communicates via HTTP/HTTPS.
+ • GET, POST, PUT, and DELETE are common HTTP methods used by REST.
+ • JSON is the most popular format for data transmission due to its lightweight nature, although XML is also frequently used.
+ • Because REST is stateless, every client request must provide all relevant information without depending on previous queries.
+ • REST is scalable and suitable for contemporary mobile and online apps.
+ • It supports a variety of data types, is adaptable, and is simple to integrate.
+ • Applications like YouTube, Instagram, Twitter, and weather services make extensive use of REST APIs.
+
+2. The Simple Object Access Protocol (SOAP) architecture
+
+ • The SOAP protocol establishes stringent guidelines for the format and transmission of messages.
+ • It is heavier than REST but more structured because all data communication is done via XML.
+ • Several protocols, including HTTP, SMTP, FTP, and others, are supported by SOAP.
+Because of built-in standards like WS-Security, it is extremely safe. Additionally, SOAP supports ACID transactions,     which is helpful for enterprise-level operations, banking, and payment systems.
+ Depending on the need, SOAP can be either stateless or stateful.
+ • It adheres to a strict message format, with header and content definitions included in an envelope.
+
+Shortcomings of SOAP:-
+
+ • Heavy and Complex: Because SOAP messages employ XML, they are big and take longer to process.
+ • Difficult to Implement: Demands stringent guidelines and regulations, which lengthens the time needed for development and upkeep.
+ • Reduced Performance: Compared to REST (JSON), heavy XML structures result in slower data delivery.
+ • Less Flexible: SOAP is mostly limited to XML and does not readily handle other data formats.
+ • Overhead: Needs additional system resources and bandwidth.
+ • Slower performance and large message sizes make it unsuitable for mobile apps.
+ • More complicated than REST, which is lightweight and straightforward, making it more difficult for developers.
+
+Q5. Differentiate between REST and SOAP.
+ANS.5. REST vs. SOAP Distinctions 
+
+REST(Representational State Transfer) API
+ • A style of architecture rather than a protocol.
+ • Communicates via HTTP/HTTPS.
+ • Supported data types include JSON, XML, HTML, and Text, with JSON being the most popular.
+ • Easy to use, quick, and light.
+ • By default, each request is autonomous and stateless.
+ • Ideal for social media, cloud services, mobile apps, and the web.
+ • More adaptable and simpler to incorporate.
+ • Because formatting is straightforward, less bandwidth is used.
+
+SOAP(Simple Object Access Protocol ) API
+
+ • Strict protocol with established guidelines.
+ • Uses a variety of protocols, including FTP, SMTP, and HTTP.
+ • Only allows data interchange in XML format.
+ • Because of the vast XML structure, it is heavy and slow.
+ • Both stateful and stateless are possible.
+ • Ideal for business-level applications such as insurance, banking, and payments.
+ • Because of WS-Security standards, it is more secure.
+ • More bandwidth is needed, and implementation is more difficult.
